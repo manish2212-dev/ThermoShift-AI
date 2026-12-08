@@ -1,0 +1,6 @@
+{
+  "name": "ThermoShift AI",
+  "description": "Intelligent Construction Operations & Recovery Platform — Protect Workers. Recover Operations. Build Resilience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
